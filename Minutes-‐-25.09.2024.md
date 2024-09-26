@@ -136,7 +136,7 @@ Wednesday Morning | 25/09/2024 | 1300-1400 | 1 hour | Finalised initial app outl
 <ul>
 <li>Mobile or web app?
 <ul>
-<li>Up to my discretion, leaning more towards a mobile app but have to think ahead in terms of deploying the app and also how likely I can implement the MVP in these technologies.</li>
+<li><i>Up to my discretion, leaning more towards a mobile app but have to think ahead in terms of deploying the app and also how likely I can implement the MVP in these technologies.</i></li>
 </ul>
 </li>
 <li>Tech stack?
@@ -144,7 +144,7 @@ Wednesday Morning | 25/09/2024 | 1300-1400 | 1 hour | Finalised initial app outl
 <li>For mobile React Native or Flutter?
 <ul>
 <li>Python backend with postgreSQL database.</li>
-<li>My choice but agreed this seemed like an appropriate choice.</li>
+<li><i>My choice but agreed this seemed like an appropriate choice.</i></li>
 </ul>
 </li>
 <li>For web React with Python Django middleware?</li>
@@ -154,33 +154,33 @@ Wednesday Morning | 25/09/2024 | 1300-1400 | 1 hour | Finalised initial app outl
 <ul>
 <li>Perhaps a further category, on top of expenses and incomes, for savings if money has been moved to a separate account? E.g. retirement funds, isa’s, savings accounts etc.
 <ul>
-<li>Liked this idea.</li>
+<li><i>Liked this idea.</i></li>
 </ul>
 </li>
 <li>Should categories be generated for the user with the option for them to add their own?
 <ul>
-<li>Liked this idea.</li>
+<li><i>Liked this idea.</i></li>
 </ul>
 </li>
 <li>Reports extended to weekly and yearly as well rather than just monthly?
 <ul>
-<li>Liked this idea.</li>
+<li><i>Liked this idea.</i></li>
 </ul>
 </li>
 <li>Perhaps generate reports that highlight spending in the specific categories?
 <ul>
-<li>Liked this idea.</li>
+<li><i>Liked this idea.</i></li>
 </ul>
 </li>
 <li>When saving is mentioned, is this money they’re putting away or savings as in areas of their life they’re cutting spending?
 <ul>
-<li>Meant more along the lines of putting money aside but likes the idea of highlighting areas where spending can be cut down.</li>
+<li><i>Meant more along the lines of putting money aside but likes the idea of highlighting areas where spending can be cut down.</i></li>
 </ul>
 </li>
 <li>Should user data be stored locally or in a server?
 <ul>
 <li>I lean more towards the server method.</li>
-<li>Agrees that a server is probably the best method for storing data persistently.</li>
+<li><i>Agrees that a server is probably the best method for storing data persistently.</i></li>
 </ul>
 </li>
 </ul>
@@ -189,17 +189,17 @@ Wednesday Morning | 25/09/2024 | 1300-1400 | 1 hour | Finalised initial app outl
 <ul>
 <li>Automatic category assignment?
 <ul>
-<li>Nice idea but probably out of the scope of the MVP.</li>
+<li><i>Nice idea but probably out of the scope of the MVP.</i></li>
 </ul>
 </li>
 <li>Calculations on savings for periods of time based on the interest rate of the account they’re stored in?
 <ul>
-<li>Nice idea but probably out of the scope of the MVP.</li>
+<li><i>Nice idea but probably out of the scope of the MVP.</i></li>
 </ul>
 </li>
 <li>Being able to have multiple bank accounts in the app to organise spending/savings better?
 <ul>
-<li>Yes good idea and perhaps something to be part of the MVP.</li>
+<li><i>Yes good idea and perhaps something to be part of the MVP.</i></li>
 </ul>
 </li>
 <li>More advanced;
@@ -207,12 +207,12 @@ Wednesday Morning | 25/09/2024 | 1300-1400 | 1 hour | Finalised initial app outl
 <li>Track stock and shares accounts?
 <ul>
 <li>Would involve accessing stock information.</li>
-<li>Probably in could have/won’t have.</li>
+<li><i>Probably in could have/won’t have.</i></li>
 </ul>
 </li>
 <li>Connect actual bank accounts?
 <ul>
-<li>Probably in could have/won’t have.</li>
+<li><i>Probably in could have/won’t have.</i></li>
 </ul>
 </li>
 </ul>
@@ -221,22 +221,22 @@ Wednesday Morning | 25/09/2024 | 1300-1400 | 1 hour | Finalised initial app outl
 </li>
 <li>What works for you for this semester in terms of meetings?
 <ul>
-<li>Half-hour meetings at 1430 on Wednesdays works for us both.</li>
+<li><i>Half-hour meetings at 1430 on Wednesdays works for us both.</i></li>
 <li>Would you like the meeting notes sent to you?
 <ul>
-<li>Yes, put the meeting notes on the Moodle and GitHub Wiki and send them along in the pre-meeting email for the following week.</li>
+<li><i>Yes, put the meeting notes on the Moodle and GitHub Wiki and send them along in the pre-meeting email for the following week.</i></li>
 </ul>
 </li>
 </ul>
 </li>
 <li>Logging hours? Is this still something to do?
 <ul>
-<li>Yes but more for my own benefit to ensure I’m spending enough time on my project.</li>
+<li><i>Yes but more for my own benefit to ensure I’m spending enough time on my project.</i></li>
 </ul>
 </li>
 <li>Would you like access to my GitHub repo?
 <ul>
-<li>Yes, I have sent an invite to this repo to Sofiat.</li>
+<li><i>Yes, I have sent an invite to this repo to Sofiat.</i></li>
 </ul>
 </li>
 </ul>
