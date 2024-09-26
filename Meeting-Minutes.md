@@ -1,1 +1,1 @@
-[Minutes - 25/09/2024]()
+[Minutes - 25/09/2024](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-25.09.2024)
