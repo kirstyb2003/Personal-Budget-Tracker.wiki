@@ -8,15 +8,15 @@
 <h3>Progress Made</h3>
 <ul>
 <li>Set up my <a href="https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Meeting-Minutes">GitHub wiki</a> to be able to write my meeting notes there.</li>
-<li>Created a <a href="https://www.notion.so/Project-Timeline-10c1f372b43780fcb925f8906e06e33d?pvs=4">project timeline</a>.</li>
-<li>Completed a <a href="https://www.notion.so/App-Comparison-1111f372b4378078bb3de02d584e741f?pvs=4">thorough analysis</a> of 4 similar apps and found 5 more to look at.
+<li>Created a <a href="https://dolomite-account-777.notion.site/Project-Timeline-10c1f372b43780fcb925f8906e06e33d?pvs=25">project timeline</a>.</li>
+<li>Completed a <a href="https://dolomite-account-777.notion.site/App-Comparison-1111f372b4378078bb3de02d584e741f">thorough analysis</a> of 4 similar apps and found 5 more to look at.
 <ul>
 <li>Wrote down all the features/what made each app unique.</li>
 <li>Noted down positive and negative reviews found in the app store.</li>
 <li>Used this to help build my own list of requirements.</li>
 </ul>
 </li>
-<li>Wrote a comprehensive and fleshed out <a href="https://www.notion.so/Product-Requirements-1111f372b43780d3b4e1d0cbd8a45c46?pvs=4">list of requirements</a> that includes all my ideas.
+<li>Wrote a comprehensive and fleshed out <a href="https://dolomite-account-777.notion.site/Product-Requirements-1111f372b43780d3b4e1d0cbd8a45c46">list of requirements</a> that includes all my ideas.
 <ul>
 <li>Split these into functional and end-user requirements.</li>
 <li>Researched appropriate tech stacks that would allow easy and continued deployment.
