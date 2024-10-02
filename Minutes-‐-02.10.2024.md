@@ -8,8 +8,8 @@
 <h3>Progress Made</h3>
 <ul>
 <li>Set up my <a href="https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Meeting-Minutes">GitHub wiki</a> to be able to write my meeting notes there.</li>
-<li>Created a <a href="https://www.notion.so/Project-Timeline-10c1f372b43780fcb925f8906e06e33d?pvs=21">project timeline</a>.</li>
-<li>Completed a <a href="https://www.notion.so/1111f372b4378078bb3de02d584e741f?pvs=21">thorough analysis</a> of 4 similar apps and found 5 more to look at.
+<li>Created a <a href="https://www.notion.so/Project-Timeline-10c1f372b43780fcb925f8906e06e33d?pvs=4">project timeline</a>.</li>
+<li>Completed a <a href="https://www.notion.so/App-Comparison-1111f372b4378078bb3de02d584e741f?pvs=4">thorough analysis</a> of 4 similar apps and found 5 more to look at.
 <ul>
 <li>Wrote down all the features/what made each app unique.</li>
 <li>Noted down positive and negative reviews found in the app store.</li>
