@@ -16,7 +16,7 @@
 <li>Used this to help build my own list of requirements.</li>
 </ul>
 </li>
-<li>Wrote a comprehensive and fleshed out <a href="https://www.notion.so/1111f372b43780d3b4e1d0cbd8a45c46?pvs=21">list of requirements</a> that includes all my ideas.
+<li>Wrote a comprehensive and fleshed out <a href="https://www.notion.so/Product-Requirements-1111f372b43780d3b4e1d0cbd8a45c46?pvs=4">list of requirements</a> that includes all my ideas.
 <ul>
 <li>Split these into functional and end-user requirements.</li>
 <li>Researched appropriate tech stacks that would allow easy and continued deployment.
