@@ -3,9 +3,9 @@
 <!--StartFragment--><h2>Minutes - 09/10/2024</h2>
 <p></p>
 
-Time: 1430-1500.
+**Time**: 1430-1500.
 
-Attendees: Kirsty Balfour, Sofiat Olaosebikan.
+**Attendees**: Kirsty Balfour, Sofiat Olaosebikan.
 
 <p></p>
 <h3>Progress Made</h3>
