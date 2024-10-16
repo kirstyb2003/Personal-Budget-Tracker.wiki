@@ -39,7 +39,7 @@ Saturday |   |   |   |  
 Sunday |   |   |   |  
 Monday |   |   |   |  
 Tuesday |   | 1100-1400; 1500-1600; 1900-2200 | 7 | Analysed and extracted the important results from the user survey; updated the product requirements; finalised the MVP
-Wednesday Morning |   | 0900-1330 | 4.5 | Architecture diagrams; beginning of ER diagram
+Wednesday Morning |   | 0900-1330 | 4.5 | Architecture diagram; beginning of ER diagram
 
 
 <br><h3>Questions</h3>
