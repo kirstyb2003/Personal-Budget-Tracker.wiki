@@ -4,9 +4,10 @@
 
 **Attendees**: Kirsty Balfour, Sofiat Olaosebikan.
 
+
 ### Progress Made
 
-- Designed and drew [[ER diagrams](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21)](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21) for the MVP; the Should Have requirements and the Could Have requirements.
+- Designed and drew [ER diagrams](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21) for the MVP; the Should Have requirements and the Could Have requirements.
 - Specified the [[data types and constraints](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21)](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21) for each database attribute for the MVP, Should Have and Could Have database designs.
 - Brainstormed a name: Evergreen Budgeting
 - Designed the following [[wireframes](https://www.notion.so/Wireframes-1261f372b43780bab9a4dcc1253c3ae0?pvs=21)](https://www.notion.so/Wireframes-1261f372b43780bab9a4dcc1253c3ae0?pvs=21):
@@ -14,6 +15,7 @@
         - Both phone and desktop views
     - Home page
         - Phone view
+
 
 **Logged Time**
 
@@ -28,6 +30,7 @@
 | Tuesday | 22/10/2024 | 1200-1245; 1330-1400; 1500-1600 | 2.25 | Brainstormed app name; designed the login wireframes. |
 | Wednesday Morning | 23/10/2024 | 1130-1230; 1400-1430 | 1.5 | Designed the phone home page wireframe. |
 
+
 ### Questions
 
 - How do you feel about the app name Evergreen Budgeting?
@@ -37,11 +40,13 @@
 - Do you think I should do the rest of the wireframes in as much detail?
     - *As long as there’s a balance between work being done and detail, don’t spend more than this week on it.*
 
+
 ### Issues Discussed
 
 - Add a date next to the upcoming expenses and incomes on the home page wireframe
 - Last meeting will be the 27th of November
 - Start status report and submit to the normal deadline despite Sofiat going on holiday early
+
 
 ### Objectives for the Next Week
 
