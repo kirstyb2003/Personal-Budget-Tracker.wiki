@@ -8,9 +8,9 @@
 ### Progress Made
 
 - Designed and drew [ER diagrams](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21) for the MVP; the Should Have requirements and the Could Have requirements.
-- Specified the [[data types and constraints](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21)](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21) for each database attribute for the MVP, Should Have and Could Have database designs.
+- Specified the [data types and constraints](https://www.notion.so/ER-Diagrams-1251f372b437802294edf8d981bc6c6b?pvs=21) for each database attribute for the MVP, Should Have and Could Have database designs.
 - Brainstormed a name: Evergreen Budgeting
-- Designed the following [[wireframes](https://www.notion.so/Wireframes-1261f372b43780bab9a4dcc1253c3ae0?pvs=21)](https://www.notion.so/Wireframes-1261f372b43780bab9a4dcc1253c3ae0?pvs=21):
+- Designed the following [wireframes](https://www.notion.so/Wireframes-1261f372b43780bab9a4dcc1253c3ae0?pvs=21):
     - Login
         - Both phone and desktop views
     - Home page
