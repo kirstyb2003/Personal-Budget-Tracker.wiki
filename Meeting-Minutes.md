@@ -7,3 +7,5 @@
 4. [Minutes - 16/10/2024](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-16.10.2024)
 
 5. [Minutes - 23/10/2024](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-23.10.2024)
+
+6. [Minutes - 30.10.2024](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-30.10.2024)
