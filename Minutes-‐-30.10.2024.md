@@ -1,7 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 30/10/2024</h2>
-<br>**Time**: 1430-1500.
+<br>
+**Time**: 1430-1500.
 
 **Attendees**: Kirsty Balfour, Sofiat Olaosebikan.
 <br>
