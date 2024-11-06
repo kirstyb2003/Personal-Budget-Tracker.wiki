@@ -7,12 +7,12 @@
 
 ### Progress Made
 
-- Completed all needed [[wireframes](https://www.notion.so/1261f372b43780bab9a4dcc1253c3ae0?pvs=21)](https://www.notion.so/1261f372b43780bab9a4dcc1253c3ae0?pvs=21)
+- Completed all needed [wireframes](https://www.notion.so/1261f372b43780bab9a4dcc1253c3ae0?pvs=21)
     - Specifically the Budget, Log Transaction & Reports pages
-- Compared the created wireframes with the [[MVP requirements](https://www.notion.so/1111f372b43780d3b4e1d0cbd8a45c46?pvs=21)](https://www.notion.so/1111f372b43780d3b4e1d0cbd8a45c46?pvs=21) and highlighted requirements that haven’t been represented in the wireframes.
+- Compared the created wireframes with the [MVP requirements](https://www.notion.so/1111f372b43780d3b4e1d0cbd8a45c46?pvs=21) and highlighted requirements that haven’t been represented in the wireframes.
 - Switched the tech stack in my repo to be Angular, Node.js and PostgreSQL rather than React.js
 - Created a home component and nav bar component.
-- Updated the [[architecture diagram](https://www.notion.so/1211f372b4378067b946d02201fc92f0?pvs=21)](https://www.notion.so/1211f372b4378067b946d02201fc92f0?pvs=21) to show this change from React to Angular
+- Updated the [architecture diagram](https://www.notion.so/1211f372b4378067b946d02201fc92f0?pvs=21) to show this change from React to Angular
 
 **Logged Time**
 
