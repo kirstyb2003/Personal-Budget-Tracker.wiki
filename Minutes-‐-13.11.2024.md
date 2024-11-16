@@ -1,6 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 13/11/2024</h2>
+<br><b>Time:</b> 1430-1500.
+<br>
+<b>Attendees:</b> Kirsty Balfour, Sofiat Olaosebikan. <br>
 <h3>Progress Made</h3>
 <ul>
 <li>Fixed pipeline error.</li>
