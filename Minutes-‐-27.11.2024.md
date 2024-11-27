@@ -6,7 +6,7 @@
 
 ### Progress Made
 
-- Hosted my express.js server on vercel, can be found [[here](https://evergreen-budgeting-server.vercel.app/)](https://evergreen-budgeting-server.vercel.app/).
+- Hosted my express.js server on vercel, can be found [here](https://evergreen-budgeting-server.vercel.app/).
 - Dealt with CORS errors when trying to post data from the registration form to my backend.
     - May have introduced security vulnerabilities, have yet to look into this.
 - Hosted my database on Supabase.
