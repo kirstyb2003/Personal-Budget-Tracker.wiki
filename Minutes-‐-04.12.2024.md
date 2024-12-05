@@ -1,6 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 04/12/2024</h2>
+<b>Time</b>: 1430-1500.
+
+<b>Attendees</b>: Kirsty Balfour.
 <h3>Progress Made</h3>
 <ul>
 <li>Created the transaction entity both locally and in the deployed database</li>
