@@ -1,6 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 19/12/2024</h2>
+<b>Time:</b> 1400-1500<br>
+<b>Attendees:</b> Kirsty Balfour, David Manlove
+
 <h3>Progress Made</h3>
 <ul>
 <li>Created the savings_goal entity
@@ -24,10 +27,7 @@ Saturday |   |   |   |  
 Sunday |   |   |   |  
 
 
-<h3>Questions</h3>
-<ul>
-<li></li>
-</ul>
+
 <h3>Issues Discussed</h3>
 <ul>
 <li>Amount of work I’m getting done:
