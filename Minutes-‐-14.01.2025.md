@@ -1,6 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 14/01/2025</h2>
+<br><b>Time:</b> 1430<br>
+<b>Attendees:</b> Kirsty Balfour, Sofiat Olaosebikan <br>
 <h3>Progress Made</h3>
 <ul>
 <li>Created the create a savings goal form</li>
@@ -20,11 +22,6 @@ Saturday |   |   |   |  
 Sunday |   |   |   |  
 Monday | 14/01/2025 | 2000-0000 | 4 |  
 
-
-<h3>Questions</h3>
-<ul>
-<li></li>
-</ul>
 <h3>Issues Discussed</h3>
 <ul>
 <li>Start planning evaluation so it’s ready to go while implementing</li>
