@@ -1,6 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 28/01/2025</h2>
+<br><b>Time:</b> 1430-1500
+<br>
+<b>Attendees:</b> Kirsty Balfour, Sofiat Oloasebikan <br><br>
 <h3>Progress Made</h3>
 <br><b>Time:</b> 1430-1500
 <br>
