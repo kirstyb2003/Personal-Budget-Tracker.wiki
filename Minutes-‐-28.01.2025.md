@@ -5,9 +5,6 @@
 <br>
 <b>Attendees:</b> Kirsty Balfour, Sofiat Oloasebikan <br><br>
 <h3>Progress Made</h3>
-<br><b>Time:</b> 1430-1500
-<br>
-<b>Attendees:</b> Kirsty Balfour, Sofiat Oloasebikan <br>
 <ul>
 <li>Home page and report pages completely finished and deployed.</li>
 <li>All completed pages have phone/smaller screen views.</li>
