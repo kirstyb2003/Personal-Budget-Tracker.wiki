@@ -5,7 +5,7 @@
 <p><strong>Time</strong>: 1430-1500.</p>
 <p><strong>Attendees</strong>: Kirsty Balfour, Sofiat Olaosebikan</p>
 <p></p>
-<h3>Progress Made 16</h3>
+<h3>Progress Made</h3>
 <ul>
 <li>Added currency symbols to the pie chart labels</li>
 <li>Tested the application with pseudo-real transactions, budget and savings goals
@@ -30,11 +30,11 @@ Sunday | 02/02/2025 | 1730-1800 | 0.5 | Fixed reloading error that stopped the t
 Monday |   |   |   |  
 
 
-<h3>Issues Discussed 16</h3>
+<h3>Issues Discussed</h3>
 <ul>
 <li>Check ethics checklists for the evaluation</li>
 </ul>
-<h3>Objectives for the Next Week 16</h3>
+<h3>Objectives for the Next Week</h3>
 <ul>
 <li>Have started the evaluation</li>
 </ul><!--EndFragment-->
