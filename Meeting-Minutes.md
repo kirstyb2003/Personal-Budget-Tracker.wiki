@@ -29,3 +29,5 @@
 15. [Minutes - 04/02/2025](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Meeting-Minutes-%E2%80%90-04.02.2025)
 
 16. [Minutes - 11/02/2025](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-11.02.2025)
+
+17. [Minutes - 18/02/2025](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-18.02.2025)
