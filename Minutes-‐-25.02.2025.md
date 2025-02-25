@@ -1,6 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><h2>Minutes - 25/02/2025</h2>
+<br><b>Time:</b> 1400<br>
+<b>Attendees:</b> Kirsty Balfour, Sofiat Olaosebikan <br>
 <h3>Progress Made</h3>
 <ul>
 <li>Completed my last 2 evaluations</li>
