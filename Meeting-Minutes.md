@@ -39,3 +39,5 @@
 20. [Minutes - 11/03/2025](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-11.03.2025)
 
 21. [Minutes - 18/03/2025](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-18.03.2025)
+
+22. [Minutes - 25/03/2025](https://github.com/kirstyb2003/Personal-Budget-Tracker/wiki/Minutes-%E2%80%90-25.03.2025)
