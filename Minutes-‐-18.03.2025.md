@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><h2>Minutes - 18/03/2025</h2>
 <b>Time:</b> 1430 <br>
-<b>Attendees:</b> Kirsty Balfour Olaosebikan
+<b>Attendees:</b> Kirsty Balfour, Sofiat Olaosebikan
 <h3>Progress Made</h3>
 <ul>
 <li>Wrote the Background, Analysis and Design chapters of the dissertation</li>
